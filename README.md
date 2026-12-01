@@ -2,7 +2,7 @@
 
 A hands-on lab for building sysadmin and networking skills: virtualization, storage, routing and switching, and Windows Server administration.
 
-<img src="images/rack-2026-11-30.jpg" alt="Homelab rack, November 2026" width="450">
+<img src="images/homelab-11-30-2026.jpg" alt="Homelab rack, November 2026" width="450">
 
 ## Hardware
 
@@ -30,13 +30,10 @@ Flint 2 (192.168.8.1 home / 192.168.10.1 lab)
 
 ## Status
 
-X = Finished
-O = Work in progress
-
 - [x] Proxmox cluster with shared NFS storage from nas1
 - [x] Lab subnet routed by the Flint 2, reachable from the home network
 - [x] Catalyst switch managed in-band over SSH
-- [O] DC01: Windows Server 2025, AD DS forest `lab.lan`
+- [ ] DC01: Windows Server 2025, AD DS forest `lab.lan`
 - [ ] Group Policy and file server
 - [ ] Proxmox backup jobs to `bulkpool`
 - [ ] Jellyfin media server
